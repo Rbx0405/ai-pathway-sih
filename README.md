@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Powered Personalized Learning Path Generator (Enhanced with Gamification)
+
+A responsive Next.js 14+ (App Router) site built with Tailwind CSS v4 that visually explains the system architecture and user flow.
+
+## Tech Stack
+- Next.js 15 (App Router)
+- React 19
+- Tailwind CSS v4 (`@tailwindcss/postcss`)
+- TypeScript
+- lucide-react (icons)
 
 ## Getting Started
 
-First, run the development server:
-
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open http://localhost:3000 in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
+```
+nextintern-2/
+├─ app/
+│  ├─ globals.css        # Tailwind v4 import + global styles
+│  ├─ layout.tsx         # Root layout with sticky Navbar
+│  └─ page.tsx           # Composed sections for the landing page
+├─ components/
+│  ├─ Navbar.tsx
+│  ├─ Hero.tsx
+│  ├─ Overview.tsx
+│  ├─ Workflow.tsx       # Flow Breakdown (A–G)
+│  ├─ Diagram.tsx
+│  ├─ Features.tsx
+│  ├─ Audience.tsx
+│  └─ Footer.tsx
+├─ public/
+├─ next.config.ts
+├─ postcss.config.mjs
+├─ tsconfig.json
+└─ package.json
+```
 
-## Learn More
+## Sections
+- Hero: Title, subtitle, description, CTAs (Explore Workflow, Get Started)
+- Overview: Two-column layout (text + illustration) covering problem, scale, compliance
+- Flow Breakdown: Cards for A–G blocks (Profile, AI/ML Engine, NCVET DB, Pathway, Gamification, Feedback & LMI, Output Dashboard)
+- Diagram: Simple flow made with boxes and arrows
+- Key Features: 4 feature cards (Scalability, Compliance, Gamification, AI Chatbot)
+- Target Audience: Learners 17–25 highlighted
+- Footer: Hackathon credits, contact, and social links
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+- Smooth scrolling enabled via `html { scroll-behavior: smooth; }` in `app/globals.css` and sticky `Navbar` in `app/layout.tsx`.
+- Icons provided by `lucide-react`.
+- All sections are semantic and have unique IDs for in-page anchor navigation.
+# ai-pathway-sih
